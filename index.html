@@ -29,7 +29,7 @@
           polymer actuators to autonomous mobile robots.
         </p>
         <div class="hero-actions">
-          <a href="#research" class="btn btn-primary">View Research</a>
+          <a href="#achievements" class="btn btn-primary">View Publications</a>
           <a href="#contact" class="btn btn-outline">Get in Touch</a>
         </div>
         <div class="hero-social">
@@ -60,9 +60,10 @@
       </label>
       <ul>
         <li><a href="#about">About</a></li>
+        <li><a href="#news">News</a></li>
         <li><a href="#history">History</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
+        <li><a href="#achievements">Publications</a></li>
+        <li><a href="#publications">Theses</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -94,9 +95,22 @@
       </div>
     </section>
 
+    <!-- NEWS -->
+    <section id="news" class="section">
+      <h2><span class="section-index">02</span>News</h2>
+      <div class="content card reveal">
+        <ul class="news-list">
+          <li class="news-item"><span class="news-date">Dec 2026</span><span class="news-text">Presented at <strong>SI2026</strong> (SICE System Integration Division Annual Conference).</span></li>
+          <li class="news-item"><span class="news-date">Jul 2026</span><span class="news-text">Our project “Development of an electrostatic-adhesion soft gripper for an unmanned beverage-serving system” was selected for the FY2026 Industry–Academia Co-creation Challenge R&amp;D Program (company-needs type) by the Aichi Science &amp; Technology Foundation. <a href="https://www.astf.or.jp/post/challenge_kigyou_saitaku2026" target="_blank" rel="noopener">[Link]</a></span></li>
+          <li class="news-item"><span class="news-date">Mar 2026</span><span class="news-text">Returned to Japan from Germany.</span></li>
+          <li class="news-item"><span class="news-date">Mar 2025</span><span class="news-text">Received a Master of Engineering from the Graduate School of Toyohashi University of Technology and an M.Sc. from the University of Stuttgart, Germany.</span></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- HISTORY / CAREER TIMELINE -->
     <section id="history" class="section">
-      <h2><span class="section-index">02</span>Career &amp; Education History</h2>
+      <h2><span class="section-index">03</span>Career &amp; Education History</h2>
       <div class="content">
         <div class="timeline">
 
@@ -252,75 +266,34 @@
       </div>
     </section>
 
-    <!-- RESEARCH -->
-    <section id="research" class="section">
-      <h2><span class="section-index">03</span>Ongoing Research / Projects</h2>
+    <!-- PUBLICATIONS & PRESENTATIONS -->
+    <section id="achievements" class="section">
+      <h2><span class="section-index">04</span>Publications &amp; Presentations</h2>
       <div class="content">
 
-        <div class="research-item card reveal">
-          <div class="research-item-head">
-            <h3>Temperature Estimation of a Peltier Element Using TCN</h3>
-            <div class="tags">
-              <span class="tag">TCN</span>
-              <span class="tag">Time-Series</span>
-              <span class="tag">System ID</span>
-            </div>
+        <h3 class="subsection-title">Journal Papers</h3>
+        <div class="publication card reveal">
+          <div class="publication-head">
+            <h3>Journal paper in preparation</h3>
+            <span class="badge badge-outline">Planned</span>
           </div>
-          <div class="research-image-placeholder">
-            <img src="images/TCN.png" alt="TCN temperature estimation">
-          </div>
-          <p>
-            The temperature dynamics of Peltier elements have significant delay, nonlinear effects, and hysteresis, making accurate control difficult.
-            Such time-dependent systems benefit from temporal models. I use a temporal convolutional network (TCN) to estimate the temperature
-            response from current input in real time, collecting experimental data and evaluating model accuracy and response speed.
+          <p class="publication-meta">
+            <strong>Status:</strong> Submission to an international journal planned within FY2026.
           </p>
         </div>
 
-        <div class="research-item card reveal">
-          <div class="research-item-head">
-            <h3>Autonomous Navigation of a Mecanum-Wheel Robot</h3>
-            <div class="tags">
-              <span class="tag">ROS</span>
-              <span class="tag">SLAM</span>
-              <span class="tag">Path Planning</span>
-              <span class="tag">Coral TPU</span>
-            </div>
+        <h3 class="subsection-title">Presentations</h3>
+        <div class="publication card reveal">
+          <div class="publication-head">
+            <h3>フィードフォワード制御を用いたElectro-ionic soft actuatorの高速化と電圧制限による性能低下</h3>
+            <span class="badge">Domestic Conference</span>
           </div>
-          <div class="research-image-placeholder">
-            <img src="images/mechanum.png" alt="Mecanum-wheel robot">
-          </div>
-          <p>
-            ROS is the de-facto framework for robotics with many reusable algorithms and tools. This project builds a ROS-based autonomous navigation
-            system for a four-wheel mecanum robot as a research-ready platform. It integrates SLAM, path planning, obstacle avoidance, and object recognition.
-            With a Google Coral USB accelerator, it achieves fast image processing and real-time control.
+          <p class="publication-meta">
+            <strong>English title:</strong> Acceleration of electro-ionic soft actuators using feedforward control and performance degradation due to voltage limits<br>
+            <strong>Presenter:</strong> Junya Nakada<br>
+            <strong>Type:</strong> Oral Presentation (SICE System Integration Division Annual Conference, SI2026, Dec 2026)
           </p>
         </div>
-
-        <div class="research-item card reveal">
-          <div class="research-item-head">
-            <h3>Reinforcement Learning Control of a Two-Wheeled Inverted Pendulum</h3>
-            <div class="tags">
-              <span class="tag">Reinforcement Learning</span>
-              <span class="tag">Kalman Filter</span>
-              <span class="tag">PID</span>
-            </div>
-          </div>
-          <div class="research-image-placeholder">
-            <img src="images/two_wheel.png" alt="Two-wheeled inverted pendulum robot">
-          </div>
-          <p>
-            Leveraging recent progress in physical AI, I apply reinforcement learning to balancing and trajectory tracking of a two-wheeled inverted pendulum.
-            I designed and built the robot from chassis to electronics, and compare Kalman filter–based state estimation + PID control with RL-based control.
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- THESES / PUBLICATIONS -->
-    <section id="publications" class="section">
-      <h2><span class="section-index">04</span>Theses & Selected Results</h2>
-      <div class="content">
 
         <div class="publication card reveal">
           <div class="publication-head">
@@ -339,6 +312,14 @@
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M7 7h10v10"></path></svg>
           </a>
         </div>
+
+      </div>
+    </section>
+
+    <!-- THESES / PUBLICATIONS -->
+    <section id="publications" class="section">
+      <h2><span class="section-index">05</span>Theses</h2>
+      <div class="content">
 
         <div class="publication card reveal">
           <div class="publication-head">
@@ -390,7 +371,7 @@
 
     <!-- PROJECTS -->
     <section id="projects" class="section">
-      <h2><span class="section-index">05</span>Projects and Engineering Experience</h2>
+      <h2><span class="section-index">06</span>Projects and Engineering Experience</h2>
       <div class="content">
 
         <div class="project card reveal">
@@ -464,7 +445,7 @@
 
     <!-- CONTACT -->
     <section id="contact" class="section">
-      <h2><span class="section-index">06</span>Contact Information</h2>
+      <h2><span class="section-index">07</span>Contact Information</h2>
       <div class="content card reveal contact-card">
         <div class="contact-grid">
           <div class="contact-item">

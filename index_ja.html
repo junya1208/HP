@@ -29,7 +29,7 @@
           自律移動ロボットまで、知能システムの制御に取り組んでいます。
         </p>
         <div class="hero-actions">
-          <a href="#research" class="btn btn-primary">研究を見る</a>
+          <a href="#achievements" class="btn btn-primary">業績を見る</a>
           <a href="#contact" class="btn btn-outline">お問い合わせ</a>
         </div>
         <div class="hero-social">
@@ -60,9 +60,10 @@
       </label>
       <ul>
         <li><a href="#about">自己紹介</a></li>
+        <li><a href="#news">ニュース</a></li>
         <li><a href="#history">経歴</a></li>
-        <li><a href="#research">研究</a></li>
-        <li><a href="#publications">論文・成果</a></li>
+        <li><a href="#achievements">発表・論文</a></li>
+        <li><a href="#publications">学位論文</a></li>
         <li><a href="#projects">実務プロジェクト</a></li>
         <li><a href="#contact">連絡先</a></li>
       </ul>
@@ -87,9 +88,22 @@
       </div>
     </section>
 
+    <!-- NEWS -->
+    <section id="news" class="section">
+      <h2><span class="section-index">02</span>ニュース</h2>
+      <div class="content card reveal">
+        <ul class="news-list">
+          <li class="news-item"><span class="news-date">2026年12月</span><span class="news-text"><strong>SI2026</strong>（計測自動制御学会 システムインテグレーション部門講演会）で発表しました。</span></li>
+          <li class="news-item"><span class="news-date">2026年7月</span><span class="news-text">科学技術交流財団の令和8年度「産学協創チャレンジ研究開発事業（企業ニーズ型）」に「飲料無人提供システムのための静電吸着ソフトグリッパ技術開発」が採択されました。 <a href="https://www.astf.or.jp/post/challenge_kigyou_saitaku2026" target="_blank" rel="noopener">[リンク]</a></span></li>
+          <li class="news-item"><span class="news-date">2026年3月</span><span class="news-text">ドイツから日本に帰国しました。</span></li>
+          <li class="news-item"><span class="news-date">2025年3月</span><span class="news-text">豊橋技術科学大学大学院で修士（工学）、シュトゥットガルト大学（ドイツ）でM.Sc.を取得しました。</span></li>
+        </ul>
+      </div>
+    </section>
+
     <!-- HISTORY / CAREER TIMELINE -->
     <section id="history" class="section">
-      <h2><span class="section-index">02</span>経歴</h2>
+      <h2><span class="section-index">03</span>経歴</h2>
       <div class="content">
         <div class="timeline">
 
@@ -156,7 +170,7 @@
                 <span class="timeline-date">2024年 — 2025年</span>
                 <span class="badge badge-outline">学歴</span>
               </div>
-              <h3>修士（機械工学）</h3>
+              <h3>M.Sc.（機械工学）</h3>
               <p class="timeline-org">シュトゥットガルト大学, ドイツ</p>
               <p>
                 修士論文：Semantic Segmentation and pose estimation for automated anchoring of formwork walls<br>
@@ -172,7 +186,7 @@
                 <span class="timeline-date">2023年 — 2025年</span>
                 <span class="badge badge-outline">学歴</span>
               </div>
-              <h3>修士（機械工学）</h3>
+              <h3>修士（工学）</h3>
               <p class="timeline-org">豊橋技術科学大学 大学院, 愛知</p>
               <p>修士論文：電圧制限に対応したフィードフォワード制御による Electro-Ionic Soft Actuatorの高速化</p>
             </div>
@@ -234,73 +248,33 @@
       </div>
     </section>
 
-    <!-- RESEARCH -->
-    <section id="research" class="section">
-      <h2><span class="section-index">03</span>進行中の研究/プロジェクト</h2>
+    <!-- PUBLICATIONS & PRESENTATIONS -->
+    <section id="achievements" class="section">
+      <h2><span class="section-index">04</span>発表・論文実績</h2>
       <div class="content">
 
-        <div class="research-item card reveal">
-          <div class="research-item-head">
-            <h3>TCNを用いたペルチェ素子の温度推定</h3>
-            <div class="tags">
-              <span class="tag">TCN</span>
-              <span class="tag">時系列</span>
-              <span class="tag">システム同定</span>
-            </div>
+        <h3 class="subsection-title">論文実績</h3>
+        <div class="publication card reveal">
+          <div class="publication-head">
+            <h3>学術論文（執筆中）</h3>
+            <span class="badge badge-outline">投稿予定</span>
           </div>
-          <div class="research-image-placeholder">
-            <img src="images/TCN.png" alt="TCN">
-          </div>
-          <p>
-            ペルチェ素子の温度変化は入力に対して遅延が大きく、非線形性やヒステリシス特性を持つため、正確な温度制御が困難です。このような時間依存性のあるシステムに対しては、時間系列データを扱うことに優れたモデルが必要です。本研究では、時系列畳み込みニューラルネットワーク（TCN）を使用して、ペルチェ素子の温度応答を電流入力からリアルタイムで推定します。実験データを収集し、モデルの精度と応答速度を評価しています。
+          <p class="publication-meta">
+            <strong>状況：</strong> 今年度（2026年度）中に学術誌へ投稿予定です。
           </p>
         </div>
 
-        <div class="research-item card reveal">
-          <div class="research-item-head">
-            <h3>メカナムホイール四輪ロボットの自律走行</h3>
-            <div class="tags">
-              <span class="tag">ROS</span>
-              <span class="tag">SLAM</span>
-              <span class="tag">経路計画</span>
-              <span class="tag">Coral TPU</span>
-            </div>
+        <h3 class="subsection-title">発表実績</h3>
+        <div class="publication card reveal">
+          <div class="publication-head">
+            <h3>フィードフォワード制御を用いたElectro-ionic soft actuatorの高速化と電圧制限による性能低下</h3>
+            <span class="badge">国内学会</span>
           </div>
-          <div class="research-image-placeholder">
-            <img src="images/mechanum.png" alt="メカナムホイール四輪ロボット">
-          </div>
-          <p>
-            ROSは、ロボット開発における標準的なフレームワークであり、多くの既存アルゴリズムやツールが利用可能です。本開発プロジェクトは実際にROSをベースにしたメカナムホイール四輪ロボットの自律走行システム開発を行い、将来的な研究レベルのツールとして活用できるようにすることを目的としています。
-            特に、SLAM、経路計画、障害物回避アルゴリズム、物体認識などの開発ノウハウを構築しています。一般的なロボットとは異なり、Google Coral USBを搭載することで、高速な画像処理とリアルタイム制御を実現しています。
+          <p class="publication-meta">
+            <strong>発表者：</strong> 中田 順也<br>
+            <strong>種別：</strong> 口頭発表（計測自動制御学会 システムインテグレーション部門講演会 SI2026, 2026年12月）
           </p>
         </div>
-
-        <div class="research-item card reveal">
-          <div class="research-item-head">
-            <h3>強化学習による二輪倒立振子ロボットの制御</h3>
-            <div class="tags">
-              <span class="tag">強化学習</span>
-              <span class="tag">カルマンフィルタ</span>
-              <span class="tag">PID</span>
-            </div>
-          </div>
-          <div class="research-image-placeholder">
-            <img src="images/two_wheel.png" alt="二輪倒立振子ロボット">
-          </div>
-          <p>
-            強化学習アルゴリズムを使用して、二輪倒立振子ロボットのバランス制御と軌道追従を実現する研究です。近年のフィジカルAIの発展に伴い、強化学習を用いたロボット制御が注目されています。
-            ロボットの外装から電気回路に至るまですべて自作し、回路設計、組み立て、プログラミングを行いました。
-            「カルマンフィルタによる状態推定+PID制御器による自立制御」と「強化学習による制御」の比較を行っています。
-          </p>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- THESES / PUBLICATIONS -->
-    <section id="publications" class="section">
-      <h2><span class="section-index">04</span>論文・主要成果</h2>
-      <div class="content">
 
         <div class="publication card reveal">
           <div class="publication-head">
@@ -318,6 +292,14 @@
             <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M7 7h10v10"></path></svg>
           </a>
         </div>
+
+      </div>
+    </section>
+
+    <!-- THESES / PUBLICATIONS -->
+    <section id="publications" class="section">
+      <h2><span class="section-index">05</span>学位論文</h2>
+      <div class="content">
 
         <div class="publication card reveal">
           <div class="publication-head">
@@ -370,7 +352,7 @@
 
     <!-- PROJECTS -->
     <section id="projects" class="section">
-      <h2><span class="section-index">05</span>実務プロジェクト</h2>
+      <h2><span class="section-index">06</span>実務プロジェクト</h2>
       <div class="content">
 
         <div class="project card reveal">
@@ -443,7 +425,7 @@
 
     <!-- CONTACT -->
     <section id="contact" class="section">
-      <h2><span class="section-index">06</span>連絡先情報</h2>
+      <h2><span class="section-index">07</span>連絡先情報</h2>
       <div class="content card reveal contact-card">
         <div class="contact-grid">
           <div class="contact-item">
