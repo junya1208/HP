@@ -940,3 +940,150 @@ footer {
 .subsection-title:not(:first-child) {
     margin-top: 20px;
 }
+
+/* ==========================================================================
+   Hero video background (IPMC actuator + IPMC fish robot)
+   ========================================================================== */
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: #0b1220;
+}
+
+/* Videos are stacked; main.js cross-fades between them when one ends */
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+}
+
+.hero-video.is-active {
+    opacity: 1;
+}
+
+/* Keep the actuator (upper part of the frame) in view when cropped */
+.hero-video--ipmc {
+    object-position: 50% 25%;
+}
+
+/* Soft dark veil so the videos stay a backdrop, not the focus */
+.hero-bg::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(11, 18, 32, 0.25), rgba(11, 18, 32, 0.45));
+}
+
+header.hero > .container {
+    position: relative;
+    z-index: 1;
+}
+
+header.hero {
+    padding-bottom: 48px;
+}
+
+/* White panels keep all text readable over the moving background */
+.hero-content {
+    width: fit-content;
+    max-width: 100%;
+    margin: 12px auto 0;
+    padding: 24px 32px 22px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+}
+
+.lang-switcher {
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 999px;
+    padding: 4px 8px;
+    box-shadow: var(--shadow-sm);
+}
+
+/* Dark theme: same idea, dark panel instead of white */
+:root[data-theme="dark"] .hero-content,
+:root[data-theme="dark"] .lang-switcher {
+    background: rgba(18, 27, 46, 0.9);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .hero-content,
+    :root:not([data-theme="light"]) .lang-switcher {
+        background: rgba(18, 27, 46, 0.9);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content {
+        padding: 24px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-video {
+        transition: none;
+    }
+}
+
+.hero-content > :last-child {
+    margin-bottom: 0;
+}
+
+/* News: entries beyond the latest six are folded */
+.news-more {
+    margin-top: 12px;
+    border-top: 1px solid var(--border);
+    padding-top: 12px;
+}
+
+.news-more summary {
+    cursor: pointer;
+    font-size: 0.92em;
+    font-weight: 600;
+    color: var(--accent);
+    list-style: none;
+}
+
+.news-more summary::-webkit-details-marker {
+    display: none;
+}
+
+.news-more summary::before {
+    content: "▸ ";
+}
+
+.news-more[open] summary::before {
+    content: "▾ ";
+}
+
+.news-more[open] summary {
+    margin-bottom: 12px;
+}
+
+/* Video-only moments: the panel and veil step aside so the clip is clearly visible */
+.hero-content {
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.hero-bg::after {
+    transition: opacity 0.8s ease;
+}
+
+header.hero.show-video .hero-content {
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+}
+
+header.hero.show-video .hero-bg::after {
+    opacity: 0;
+}

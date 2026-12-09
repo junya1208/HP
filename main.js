@@ -48,6 +48,40 @@
         revealEls.forEach(function (el) { observer.observe(el); });
     }
 
+    /* Hero background: alternate fish-robot and IPMC videos ---------------- */
+    var heroVideos = document.querySelectorAll('.hero-video');
+    var hero = document.querySelector('header.hero');
+    var VIDEO_ONLY_MS = 4000;   /* how long each clip is shown without the overlay */
+    var overlayTimer = null;
+    function showVideoOnly() {
+        if (!hero) return;
+        hero.classList.add('show-video');
+        clearTimeout(overlayTimer);
+        overlayTimer = setTimeout(function () {
+            hero.classList.remove('show-video');
+        }, VIDEO_ONLY_MS);
+    }
+    if (heroVideos.length > 1 && !reduceMotion) {
+        var current = 0;
+        showVideoOnly();
+        heroVideos.forEach(function (video, i) {
+            video.addEventListener('ended', function () {
+                if (i !== current) return;
+                var next = (current + 1) % heroVideos.length;
+                var nextVideo = heroVideos[next];
+                nextVideo.currentTime = 0;
+                var p = nextVideo.play();
+                if (p && p.catch) p.catch(function () {});
+                nextVideo.classList.add('is-active');
+                video.classList.remove('is-active');
+                current = next;
+                showVideoOnly();
+            });
+        });
+    } else if (heroVideos.length && reduceMotion) {
+        heroVideos[0].pause();   /* show the still poster only */
+    }
+
     /* Active nav link on scroll --------------------------------------------- */
     var sections = document.querySelectorAll('main .section[id]');
     var navLinks = document.querySelectorAll('nav a[href^="#"]');

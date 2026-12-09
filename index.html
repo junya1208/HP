@@ -9,6 +9,10 @@
 </head>
 <body>
   <header class="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <video class="hero-video is-active" src="images/hero_fish.mp4" poster="images/hero_fish.jpg" autoplay muted playsinline preload="auto"></video>
+      <video class="hero-video hero-video--ipmc" src="images/hero_ipmc.mp4" poster="images/hero_ipmc.jpg" muted playsinline preload="auto"></video>
+    </div>
     <div class="container">
       <div class="top-bar">
         <div class="lang-switcher">
@@ -23,29 +27,7 @@
       <div class="hero-content">
         <img class="hero-avatar" src="images/me.png" alt="Photo of Junya Nakada">
         <h1>Junya Nakada</h1>
-        <p class="subtitle">M.Sc. | Robotics / Smart Materials / Control</p>
-        <p class="hero-tagline">
-          Doctoral researcher building intelligent control for soft robotics — from ionic
-          polymer actuators to autonomous mobile robots.
-        </p>
-        <div class="hero-actions">
-          <a href="#achievements" class="btn btn-primary">View Publications</a>
-          <a href="#contact" class="btn btn-outline">Get in Touch</a>
-        </div>
-        <div class="hero-social">
-          <a href="mailto:nakada.junya.vt@tut.jp" aria-label="Email" title="Email">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M2 6l10 7 10-7"></path></svg>
-          </a>
-          <a href="https://smr.me.tut.ac.jp/" target="_blank" rel="noopener" aria-label="Lab Website" title="Lab Website">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"></path></svg>
-          </a>
-          <a href="https://qiita.com/Helles_beer41" target="_blank" rel="noopener" aria-label="Qiita" title="Qiita">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-          </a>
-          <a href="https://www.researchgate.net/profile/Junya-Nakada" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate">
-            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
-          </a>
-        </div>
+        <p class="subtitle">Master of Science | Robotics / Smart Materials / Control</p>
       </div>
     </div>
   </header>
@@ -77,20 +59,13 @@
       <h2><span class="section-index">01</span>About Me</h2>
       <div class="content card reveal">
         <p>
-          I am a second-year doctoral student at the Smart Materials Robotics Laboratory, Toyohashi University of Technology.
-          My research spans control of electro-ionic soft actuators (ionic polymer actuators), robotics with machine learning,
-          and computer vision. Smart materials such as these are lightweight, flexible, and can be driven at low voltage,
-          but exhibit nonlinearities and hysteresis, which makes precise control challenging. I address these challenges using
-          control theory and machine-learning-based approaches.
+          Soft actuators, which are expected to be applied to artificial muscles, are flexible, lightweight, and can be driven at low voltage, but their nonlinearities and hysteresis make them difficult to control. I address these challenges with approaches based on control theory and machine learning.
         </p>
         <p>
-          I worked full-time as an engineer at Kasaero GmbH (Germany) on fuel-cell and UAV systems and the development
-          of a four-wheel robot. I also pursue personal projects, such as state estimation using temporal convolutional
-          networks and ROS-based autonomous mobile robots.
+          I worked as a full-time engineer at a private company (Kasaero GmbH, Germany), where I was involved in developing fuel-cell and UAV systems and a four-wheel robot. I am currently working as a part-time engineer at a Japanese company (SmartOne Inc.) on research and development of robotic arms.
         </p>
         <p>
-          My academic interests are in robotics, machine learning, and control systems. Recently, I have been focusing on
-          applying autonomous robots to real-world problems.
+          My academic interests are in soft actuators / soft sensors, robotics, machine learning, and control.
         </p>
       </div>
     </section>
@@ -104,9 +79,15 @@
           <li class="news-item"><span class="news-date">Nov 2026</span><span class="news-text">Our co-authored paper “ポート・ハミルトン系に基づく深層学習を用いたIPMCアクチュエータのシステム同定に関する研究” (A Study on System Identification of IPMC Actuators Using Deep Learning Based on Port-Hamiltonian Systems) was presented at the <strong>69th Japan Joint Automatic Control Conference</strong>. <a href="https://doi.org/10.11511/jacc.69.0_1464" target="_blank" rel="noopener">[Link]</a></span></li>
           <li class="news-item"><span class="news-date">Jul 2026</span><span class="news-text">Our project “Development of an electrostatic-adhesion soft gripper for an unmanned beverage-serving system” was selected for the FY2026 Industry–Academia Co-creation Challenge R&amp;D Program (company-needs type) by the Aichi Science &amp; Technology Foundation. <a href="https://www.astf.or.jp/post/challenge_kigyou_saitaku2026" target="_blank" rel="noopener">[Link]</a></span></li>
           <li class="news-item"><span class="news-date">Mar 2026</span><span class="news-text">Left Kasaero GmbH (Germany) and returned to Japan.</span></li>
-          <li class="news-item"><span class="news-date">Mar 2025</span><span class="news-text">Received a Master of Engineering from the Graduate School of Toyohashi University of Technology and an M.Sc. from the University of Stuttgart, Germany.</span></li>
+          <li class="news-item"><span class="news-date">Mar 2025</span><span class="news-text">Received a Master of Engineering from the Graduate School of Toyohashi University of Technology and a Master of Science from the University of Stuttgart, Germany.</span></li>
           <li class="news-item"><span class="news-date">Mar 2024</span><span class="news-text">Our paper “Accelerating electro-ionic soft actuators by feedforward control and the performance degradation by voltage limits” was presented at <strong>SPIE Smart Structures + Nondestructive Evaluation 2024</strong> (Soft Mechatronics and Wearable Systems, Long Beach, CA, USA). <a href="https://doi.org/10.1117/12.3010552" target="_blank" rel="noopener">[Link]</a></span></li>
         </ul>
+        <details class="news-more">
+          <summary>Show earlier news</summary>
+          <ul class="news-list">
+            <li class="news-item"><span class="news-date">2023</span><span class="news-text">Conducted research at the Korea Advanced Institute of Science and Technology (KAIST), South Korea, as a Visiting Student Researcher.</span></li>
+          </ul>
+        </details>
       </div>
     </section>
 
@@ -177,7 +158,7 @@
                 <span class="timeline-date">2024 — 2025</span>
                 <span class="badge badge-outline">Education</span>
               </div>
-              <h3>M.Sc. in Mechanical Engineering</h3>
+              <h3>Master of Science in Mechanical Engineering</h3>
               <p class="timeline-org">University of Stuttgart, Germany</p>
               <p>
                 Master's thesis: Semantic Segmentation and pose estimation for automated anchoring of formwork walls<br>
@@ -299,6 +280,22 @@
 
         <div class="publication card reveal">
           <div class="publication-head">
+            <h3>ポート・ハミルトン系に基づく深層学習を用いたIPMCアクチュエータのシステム同定に関する研究</h3>
+            <span class="badge">Domestic Conference</span>
+          </div>
+          <p class="publication-meta">
+            <strong>English title:</strong> A Study on System Identification of IPMC Actuators Using Deep Learning Based on Port-Hamiltonian Systems<br>
+            <strong>Authors:</strong> Ranmaru Denpouya, <u>Junya Nakada</u>, Soichiro Hano, Kotaro Uchiumi, Tetsuhiro Hiruta, Toshiki Hiruta, Kentaro Takagi<br>
+            <strong>Type:</strong> Co-authored Paper (69th Japan Joint Automatic Control Conference, Nov 2026)
+          </p>
+          <a class="paper-link" href="https://doi.org/10.11511/jacc.69.0_1464" target="_blank" rel="noopener">
+            Read paper
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M7 7h10v10"></path></svg>
+          </a>
+        </div>
+
+        <div class="publication card reveal">
+          <div class="publication-head">
             <h3>Accelerating electro-ionic soft actuators by feedforward control and the performance degradation by voltage limits</h3>
             <span class="badge">Conference</span>
           </div>
@@ -322,22 +319,6 @@
     <section id="publications" class="section">
       <h2><span class="section-index">05</span>Theses</h2>
       <div class="content">
-
-        <div class="publication card reveal">
-          <div class="publication-head">
-            <h3>ポート・ハミルトン系に基づく深層学習を用いたIPMCアクチュエータのシステム同定に関する研究</h3>
-            <span class="badge">Domestic Conference</span>
-          </div>
-          <p class="publication-meta">
-            <strong>English title:</strong> A Study on System Identification of IPMC Actuators Using Deep Learning Based on Port-Hamiltonian Systems<br>
-            <strong>Authors:</strong> Ranmaru Denpouya, <u>Junya Nakada</u>, Soichiro Hano, Kotaro Uchiumi, Tetsuhiro Hiruta, Toshiki Hiruta, Kentaro Takagi<br>
-            <strong>Type:</strong> Co-authored Paper (69th Japan Joint Automatic Control Conference, Nov 2026)
-          </p>
-          <a class="paper-link" href="https://doi.org/10.11511/jacc.69.0_1464" target="_blank" rel="noopener">
-            Read paper
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"></path><path d="M7 7h10v10"></path></svg>
-          </a>
-        </div>
 
         <div class="publication card reveal">
           <div class="publication-head">
